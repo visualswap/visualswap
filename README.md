@@ -28,7 +28,7 @@ The performance gap `Δ = Acc_base - Acc_probe` quantifies the failure.
 ```
 
 The probe data is **not** stored in this repository; it is distributed via
-HuggingFace at <https://huggingface.co/datasets/visualswap/VisualSwap>
+HuggingFace at <https://huggingface.co/datasets/ChufanSHI/VisualSwap>
 (subsets `MathVista_MINI`, `MathVerse_MINI`, `MathVision`, `MMMU_Pro_10c_COT`).
 
 
